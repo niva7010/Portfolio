@@ -1,0 +1,107 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nivasini A — Portfolio</title>
+  <style>
+    :root{--accent:#0b6efd;--bg:#f7f9fc;--card:#ffffff;--muted:#6b7280}
+    body{font-family:Inter,ui-sans-serif,system-ui,Arial,Helvetica,sans-serif;background:var(--bg);color:#0b1220;margin:0;padding:24px}
+    .container{max-width:900px;margin:24px auto}
+    .card{background:var(--card);border-radius:12px;padding:28px;box-shadow:0 8px 24px rgba(13,18,25,0.06);margin-bottom:18px}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:92px;height:92px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#7dd3fc);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:22px}
+    .muted{color:var(--muted);font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    @media(max-width:720px){.grid{grid-template-columns:1fr}}
+    ul.skills{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:8px 0;list-style:none}
+    ul.skills li{background:#eef2ff;padding:8px 10px;border-radius:8px;font-size:13px;color:#0b1670}
+    .links a{display:inline-block;margin-right:12px;text-decoration:none;color:var(--accent);font-weight:600}
+    .project{border-left:3px solid #e6eefc;padding:12px;margin:12px 0;border-radius:8px;background:#fbfdff}
+    footer{font-size:13px;color:var(--muted);text-align:center;margin-top:6px}
+    .contact-row{display:flex;flex-direction:column;gap:6px}
+    .contact-row a{color:var(--accent);text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="avatar">NA</div>
+        <div>
+          <h1>Nivasini A</h1>
+          <div class="muted">Computer Science student | Coimbatore, Tamil Nadu</div>
+          <div style="margin-top:10px" class="links">
+            <a href="https://github.com/niva7010" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/nivasini-a-952b70330/" target="_blank">LinkedIn</a>
+            <a href="mailto:nivasini06@gmail.com">Email</a>
+          </div>
+        </div>
+      </header>
+      <section style="margin-top:16px">
+        <h3 style="margin:0 0 8px 0">Career objective</h3>
+        <div class="muted">Motivated and committed student with a strong academic background and a passion for continuous learning. Eager to apply acquired knowledge and skills in a dynamic professional environment and contribute to team success.</div>
+      </section>
+    </div>
+
+    <div class="card grid">
+      <div>
+        <h3 style="margin-top:0">Education</h3>
+        <p style="margin:6px 0"><strong>B.Sc. Computer Science</strong> — KG College of Arts & Science (2023–2026)<br/><span class="muted">Percentage: 71.95%</span></p>
+        <p style="margin:6px 0"><strong>12th Std</strong> — Air Force School Coimbatore (2023)<br/><span class="muted">60.6%</span></p>
+        <p style="margin:6px 0"><strong>10th Std</strong> — Angappa CBSE Senior Secondary School (2021)<br/><span class="muted">67%</span></p>
+
+        <h3 style="margin-top:16px">Technical skills</h3>
+        <ul class="skills">
+          <li>Python</li><li>C</li><li>C++</li><li>Java</li><li>Git</li><li>SQL / SQLite</li>
+          <li>IntelliJ, Visual Studio</li><li>Figma</li><li>Adobe Illustrator</li><li>Canva</li>
+        </ul>
+
+        <h3 style="margin-top:12px">Soft skills</h3>
+        <div class="muted">Adaptability · Decision making · Problem solving · Time management · Critical thinking · Communication · Attention to detail · Self-motivation</div>
+      </div>
+
+      <div>
+        <h3 style="margin-top:0">Certifications</h3>
+        <ul>
+          <li>Google Developer Student Clubs — Gen AI Study Jams</li>
+          <li>ICT Academy — Learnathon 2024 (UI Path, Qlik, MongoDB Gen AI, MathWorks ML Onramp, Deep Learning Onramp, 2D/3D CAD, OpenRoads Designer, Celonis, Microsoft Gen AI & Copilots)</li>
+          <li>MongoDB University — Introduction to MongoDB for Students</li>
+        </ul>
+
+        <h3 style="margin-top:12px">Projects</h3>
+        <div class="project">
+          <strong>Online Doctor Consultant</strong>
+          <div class="muted" style="margin-top:6px">Python-based AI doctor consultant with a GUI for symptom-based diagnosis using Tkinter, CSV, and SQLite3. Lets users input symptoms, retrieve likely illnesses, and update the database interactively.</div>
+          <div style="margin-top:8px" class="muted"><strong>Tech:</strong> Python, Tkinter, CSV, SQLite3</div>
+        </div>
+
+        <div class="project">
+          <strong>Music App UI Design</strong>
+          <div class="muted" style="margin-top:6px">Interactive music streaming app interface designed in Figma, inspired by Spotify. Focused on accessibility, mobile responsiveness and visual hierarchy.</div>
+          <div style="margin-top:8px" class="muted"><strong>Tech:</strong> Figma</div>
+        </div>
+
+        <h3 style="margin-top:12px">Contact</h3>
+        <div class="contact-row">
+          <div class="muted">Phone: +91 8220147318</div>
+          <a href="mailto:nivasini06@gmail.com">nivasini06@gmail.com</a>
+          <div class="muted">Location: Coimbatore, Tamil Nadu, India</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0">Quick links</h3>
+      <ul>
+        <li><a href="https://github.com/niva7010" target="_blank">GitHub — github.com/niva7010</a></li>
+        <li><a href="https://www.linkedin.com/in/nivasini-a-952b70330/" target="_blank">LinkedIn — linkedin.com/in/nivasini-a-952b70330/</a></li>
+      </ul>
+    </div>
+
+    <footer>Made with ♥ — Portfolio generated from CV. Last updated: October 15, 2025</footer>
+  </div>
+</body>
+</html>
